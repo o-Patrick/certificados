@@ -9,9 +9,10 @@
 
  - **DIO (Digital Innovation One)**
     - [Formação .Net Developer (DG0UQHFV)](https://o-patrick.github.io/certificados/certificados/dio/DG0UQHFV_formacao-dotnet-developer.pdf)
-    - [Formação Angular Developer (ISYQMIMX)](https://o-patrick.github.io/certificados/certificados/dio/ISYQMIMX_angular-developer.pdf)
     - [Formação Python Backend Developer (PAERTLJK)](https://o-patrick.github.io/certificados/certificados/dio/PAERTLJK_formacao_python_backend_developer.pdf)
-    - [Introdução ao Git e ao GitHub](https://o-patrick.github.io/certificados/certificados/dio/DCF7836F_certificado-introducao-ao-git-e-ao-github.pdf)
+    - [Formação Angular Developer (ISYQMIMX)](https://o-patrick.github.io/certificados/certificados/dio/ISYQMIMX_angular-developer.pdf)
+    - [Formação JavaScript Developer (Y17GMJSD)](https://o-patrick.github.io/certificados/certificados/dio/Y17GMJSD_formacao_javascript_developer.pdf)
+    - [Introdução ao Git e ao GitHub (DCF7836F)](https://o-patrick.github.io/certificados/certificados/dio/DCF7836F_certificado-introducao-ao-git-e-ao-github.pdf)
 
  - **Cisco**
     - Cartas ao mérito
