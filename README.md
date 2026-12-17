@@ -13,6 +13,7 @@
     - [Formação Angular Developer (ISYQMIMX)](https://o-patrick.github.io/certificados/certificados/dio/ISYQMIMX_angular-developer.pdf)
     - [Formação JavaScript Developer (Y17GMJSD)](https://o-patrick.github.io/certificados/certificados/dio/Y17GMJSD_formacao_javascript_developer.pdf)
     - [Introdução ao Git e ao GitHub (DCF7836F)](https://o-patrick.github.io/certificados/certificados/dio/DCF7836F_certificado-introducao-ao-git-e-ao-github.pdf)
+    - [Formação Linux Fundamentals (IOL8R3NP)](https://o-patrick.github.io/certificados/certificados/dio/IOL8R3NP_formacao_linux_fundamentals.pdf)
 
  - **Cisco**
     - Cartas ao mérito
